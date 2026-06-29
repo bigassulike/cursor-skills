@@ -1,0 +1,4 @@
+interface:
+  display_name: "CRO System Testing"
+  short_description: "CRO clinical trial system testing context"
+  default_prompt: "Use the CRO system testing skill to understand known modules, design system test scope, test points, test cases, and defect reports."
